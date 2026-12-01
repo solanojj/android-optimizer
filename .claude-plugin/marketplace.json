@@ -1,0 +1,12 @@
+{
+  "name": "android-optimizer",
+  "owner": { "name": "solanojj" },
+  "metadata": { "description": "Interactive, reversible Android debloat and optimization over ADB." },
+  "plugins": [
+    {
+      "name": "android-optimizer",
+      "source": "./",
+      "description": "Interactive ADB agent to diagnose and debloat slow Android devices, asking before every change."
+    }
+  ]
+}
