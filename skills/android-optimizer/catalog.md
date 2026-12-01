@@ -46,6 +46,7 @@ Verified on a Galaxy Tab S6 Lite (SM-P615, Android 13, One UI 5.1). Other entrie
 | com.samsung.android.bixby.agent | optional | Bixby voice |
 | com.samsung.android.app.settings.bixby | optional | Bixby settings |
 | com.samsung.android.visionintelligence | optional | Bixby Vision |
+| com.samsung.android.bixbyvision.framework | optional | Bixby Vision framework; the Camera also uses it for scene and text recognition. Offer only if the user does not use those |
 | com.samsung.android.sm.devicesecurity | optional | Device protection (McAfee scanner, ~180 MB of RAM). Uninstall-for-user is fine |
 | com.samsung.android.forest | optional | Digital Wellbeing / screen time |
 | com.samsung.android.smartsuggestions | optional | Smart suggestions |
@@ -59,6 +60,7 @@ Verified on a Galaxy Tab S6 Lite (SM-P615, Android 13, One UI 5.1). Other entrie
 | com.samsung.android.app.galaxyfinder | optional | Finder (search in apps menu) |
 | com.samsung.android.mdx | optional | Link to Windows / Phone Link |
 | com.samsung.android.mdx.kit | optional | Link to Windows kit |
+| com.samsung.android.mdx.quickboard | optional | Media and devices panel (quick settings) |
 | com.samsung.android.smartmirroring | optional | Smart View (screen casting) |
 | com.samsung.android.app.sharelive | optional | Quick Share |
 | com.samsung.android.app.routines | optional | Modes and Routines |
@@ -82,6 +84,7 @@ Verified on a Galaxy Tab S6 Lite (SM-P615, Android 13, One UI 5.1). Other entrie
 | com.sec.android.app.desktoplauncher | keep | DeX launcher (system UI depends on it on some builds) |
 | com.sec.android.dexsystemui | keep | DeX system UI |
 | com.samsung.cmh | keep | Gallery media hub |
+| com.samsung.android.game.gos | keep | Game Optimizing Service; disabling it breaks performance profiles on some builds |
 
 ## Google
 

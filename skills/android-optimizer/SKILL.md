@@ -60,6 +60,8 @@ Read it right:
 - Right after a reboot or a system update everything is busy (dexopt, Play Store updates). Measure after uptime ≥ 5 min.
 - Note the biggest resident processes (RES) and which are bloat vs. apps the user uses.
 
+If the working directory already has `android-optimizer-<serial>-*.md` logs for this device, read them: they explain packages that are already disabled and what the user chose to keep.
+
 Report a short summary: device, Android/skin version, RAM free/total, swap use, storage %, CPU idle, top memory users, how many packages are already disabled.
 
 ## 2. Classify
