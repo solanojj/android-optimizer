@@ -1,7 +1,7 @@
 {
   "name": "android-optimizer",
   "description": "Interactive ADB agent that diagnoses a slow Android phone/tablet and, asking before every change, disables bloatware, trims caches and tunes the system. Reversible, no root.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": { "name": "solanojj" },
   "repository": "https://github.com/solanojj/android-optimizer",
   "license": "MIT",
